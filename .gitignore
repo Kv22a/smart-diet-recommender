@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Environments
+.venv/
+venv/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Local app data
+data/*.db
+*.db
+
+# Generated models
+models/*.joblib
+models/*.pkl
+
+# IDE
+.vscode/
+.idea/
